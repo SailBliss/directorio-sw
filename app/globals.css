@@ -1,0 +1,436 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --sw-pink: #F13B6B;
+    --sw-pinkSoft: #FFA8BF;
+    --sw-bg: #FAFAFA;
+    --sw-hero-bg: #eadfe4;
+    --sw-hero-text: #3e403f;
+    --sw-nav-text: #3e403f;
+    --sw-search-text: #3e403f;
+    --sw-search-placeholder: rgba(58, 54, 54, 0.5);
+    --sw-search-icon: #3e403f;
+    --sw-search-border: rgba(18, 6, 11, 0.15);
+    --sw-search-bg: rgba(255, 255, 255, 0.6);
+    --sw-search-ring: rgba(255, 255, 255, 0.8);
+    --sw-search-shadow: rgba(18, 6, 11, 0.35);
+    --sw-search-button-bg: rgba(255, 171, 206, 0.85);
+    --sw-search-button-text: #3a3636;
+    --sw-border: rgba(0, 0, 0, 0.08);
+    --background: 0 0% 100%;
+    --foreground: 0 0% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 10%;
+    --primary: 344 87% 59%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 344 100% 83%;
+    --secondary-foreground: 344 86% 25%;
+    --muted: 0 0% 97%;
+    --muted-foreground: 0 0% 45%;
+    --accent: 344 87% 59%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 344 72% 45%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 94%;
+    --input: 0 0% 94%;
+    --ring: 344 87% 59%;
+    --chart-1: 344 87% 59%;
+    --chart-2: 344 100% 83%;
+    --chart-3: 344 70% 48%;
+    --chart-4: 344 92% 67%;
+    --chart-5: 344 95% 74%;
+    --radius: 1rem;
+    --color-primary-start: #F13B6B;
+    --color-primary-end: #FFA8BF;
+  }
+  .dark {
+    --background: 0 0% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 0 0% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 0 0% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 344 87% 65%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 344 55% 30%;
+    --secondary-foreground: 0 0% 96%;
+    --muted: 0 0% 14.9%;
+    --muted-foreground: 0 0% 63.9%;
+    --accent: 344 87% 65%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 344 60% 40%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 14.9%;
+    --input: 0 0% 14.9%;
+    --ring: 344 87% 65%;
+    --chart-1: 344 87% 70%;
+    --chart-2: 344 72% 60%;
+    --chart-3: 344 60% 52%;
+    --chart-4: 344 95% 78%;
+    --chart-5: 344 50% 44%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-[var(--sw-bg)] text-foreground antialiased;
+  }
+}
+
+@layer utilities {
+  .liquid-glass-pill {
+    background-color: rgba(245, 245, 247, 0.4);
+    backdrop-filter: blur(12.6px);
+    border-radius: 9999px;
+    border: 1px solid rgba(245, 245, 247, 0.83);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  }
+
+  .liquid-glass-panel {
+    background-color: rgba(245, 245, 247, 0.4);
+    backdrop-filter: blur(12.6px);
+    border-radius: 32px;
+    border: 1px solid rgba(245, 245, 247, 0.83);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  }
+
+  .liquid-glass-rect {
+    border-radius: 22px;
+    border: 1px solid rgba(244, 244, 244, 0.83);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  }
+
+  .liquid-glass-hover {
+    transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+  }
+
+  .liquid-glass-hover:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 28px 80px -40px var(--sw-search-shadow);
+    border-color: rgba(255, 255, 255, 0.4);
+  }
+
+  @keyframes float {
+    0% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-6px);
+    }
+    100% {
+      transform: translateY(0px);
+    }
+  }
+
+  @keyframes glowPulsePink {
+    0%,
+    100% {
+      text-shadow: 0 0 16px rgba(241, 141, 177, 0.45);
+    }
+    50% {
+      text-shadow: 0 0 28px rgba(241, 141, 177, 0.7);
+    }
+  }
+
+  .glow-pink {
+    background: linear-gradient(135deg, #f18db1, #f18db1);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: 0 0 14px rgba(241, 141, 177, 0.35);
+    animation: none;
+    transition: text-shadow 120ms ease-out;
+  }
+
+  .glow-pink:hover {
+    text-shadow: 0 0 24px rgba(241, 141, 177, 0.6);
+  }
+
+  .glass-searchbar {
+    background: rgba(255, 255, 255, 0.29);
+    backdrop-filter: blur(17px);
+    -webkit-backdrop-filter: blur(17px);
+    border-radius: 9999px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow:
+      0 8px 32px rgba(0, 0, 0, 0.1),
+      inset 0 1px 0 rgba(255, 255, 255, 0.5),
+      inset 0 -1px 0 rgba(255, 255, 255, 0.1),
+      inset 0 0 22px 11px rgba(255, 255, 255, 1.1);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .glass-searchbar::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.8), transparent);
+  }
+
+  .glass-searchbar::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1px;
+    height: 100%;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.8), transparent, rgba(255, 255, 255, 0.3));
+  }
+
+  .featured-glass-pill {
+    background: rgba(241, 141, 177, 0.6);
+    backdrop-filter: blur(12.6px);
+    border-radius: 9999px;
+    border: 1px solid rgba(245, 245, 247, 0.83);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  }
+
+  .nav-search-expand-left {
+    position: relative;
+    height: 36px;
+    width: 36px;
+  }
+
+  .nav-search-expand-left .nav-search-icon {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 36px;
+    width: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    color: var(--sw-search-icon);
+  }
+
+  .nav-search-expand-left .nav-search-input {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 36px;
+    width: 0;
+    opacity: 0;
+    padding: 0 40px 2px 12px;
+    margin-right: 10px;
+    border-radius: 0;
+    border: 0;
+    border-bottom: 1px solid rgba(62, 64, 63, 0.6);
+    background: transparent;
+    font-size: 13px;
+    pointer-events: none;
+    transition: width 0.8s ease, opacity 0.3s ease;
+  }
+
+  .nav-search-expand-left:hover .nav-search-input,
+  .nav-search-expand-left:focus-within .nav-search-input {
+    width: 240px;
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .nav-search-auto-open .nav-search-input {
+    width: 240px;
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .nav-search-hidden {
+    opacity: 0;
+    pointer-events: none;
+    visibility: hidden;
+  }
+
+  @media (min-width: 640px) {
+    .nav-search-expand-left:hover .nav-search-input,
+    .nav-search-expand-left:focus-within .nav-search-input {
+      width: 300px;
+    }
+
+    .nav-search-auto-open .nav-search-input {
+      width: 300px;
+    }
+  }
+}
+
+@keyframes hero-gradient-animation {
+  0% {
+    --c-0: hsla(307, 83%, 97%, 1);
+    --x-0: 17%;
+    --y-0: 14%;
+    --s-start-0: 0%;
+    --s-end-0: 63%;
+    --c-1: hsla(326, 71%, 99%, 1);
+    --x-1: 83%;
+    --y-1: 65%;
+    --s-start-1: 0%;
+    --s-end-1: 63%;
+    --c-2: hsla(287, 78%, 98%, 1);
+    --x-2: 29%;
+    --y-2: 97%;
+    --s-start-2: 0%;
+    --s-end-2: 63%;
+  }
+
+  50% {
+    --c-0: hsla(343, 69%, 99%, 1);
+    --x-0: 32%;
+    --y-0: 72%;
+    --s-start-0: 0%;
+    --s-end-0: 63%;
+    --c-1: hsla(321, 83%, 57%, 1);
+    --x-1: 33%;
+    --y-1: 54%;
+    --s-start-1: 0%;
+    --s-end-1: 63%;
+    --c-2: hsla(280, 52%, 91%, 1);
+    --x-2: 20%;
+    --y-2: 46%;
+    --s-start-2: 0%;
+    --s-end-2: 63%;
+  }
+
+  100% {
+    --c-0: hsla(312, 75%, 59%, 1);
+    --x-0: 85%;
+    --y-0: 73%;
+    --s-start-0: 0%;
+    --s-end-0: 63%;
+    --c-1: hsla(295, 71%, 54%, 1);
+    --x-1: 59%;
+    --y-1: 37%;
+    --s-start-1: 0%;
+    --s-end-1: 63%;
+    --c-2: hsla(349, 80%, 90%, 1);
+    --x-2: 30%;
+    --y-2: 100%;
+    --s-start-2: 0%;
+    --s-end-2: 63%;
+  }
+}
+
+@property --c-0 {
+  syntax: '<color>';
+  inherits: false;
+  initial-value: hsla(307, 83%, 97%, 1)
+}
+
+@property --x-0 {
+  syntax: '<percentage>';
+  inherits: false;
+  initial-value: 17%
+}
+
+@property --y-0 {
+  syntax: '<percentage>';
+  inherits: false;
+  initial-value: 14%
+}
+
+@property --s-start-0 {
+  syntax: '<percentage>';
+  inherits: false;
+  initial-value: 0%
+}
+
+@property --s-end-0 {
+  syntax: '<percentage>';
+  inherits: false;
+  initial-value: 63%
+}
+
+@property --c-1 {
+  syntax: '<color>';
+  inherits: false;
+  initial-value: hsla(326, 71%, 99%, 1)
+}
+
+@property --x-1 {
+  syntax: '<percentage>';
+  inherits: false;
+  initial-value: 83%
+}
+
+@property --y-1 {
+  syntax: '<percentage>';
+  inherits: false;
+  initial-value: 65%
+}
+
+@property --s-start-1 {
+  syntax: '<percentage>';
+  inherits: false;
+  initial-value: 0%
+}
+
+@property --s-end-1 {
+  syntax: '<percentage>';
+  inherits: false;
+  initial-value: 63%
+}
+
+@property --c-2 {
+  syntax: '<color>';
+  inherits: false;
+  initial-value: hsla(287, 78%, 98%, 1)
+}
+
+@property --x-2 {
+  syntax: '<percentage>';
+  inherits: false;
+  initial-value: 29%
+}
+
+@property --y-2 {
+  syntax: '<percentage>';
+  inherits: false;
+  initial-value: 97%
+}
+
+@property --s-start-2 {
+  syntax: '<percentage>';
+  inherits: false;
+  initial-value: 0%
+}
+
+@property --s-end-2 {
+  syntax: '<percentage>';
+  inherits: false;
+  initial-value: 63%
+}
+
+.hero-bubbles {
+  overflow: hidden;
+  pointer-events: none;
+  --c-0: hsla(307, 83%, 97%, 1);
+  --x-0: 17%;
+  --y-0: 14%;
+  --c-1: hsla(326, 71%, 99%, 1);
+  --x-1: 83%;
+  --y-1: 65%;
+  --c-2: hsla(287, 78%, 98%, 1);
+  --x-2: 29%;
+  --y-2: 97%;
+  background-color: hsla(357, 58%, 79%, 1);
+  background-image: radial-gradient(circle at var(--x-0) var(--y-0), var(--c-0) var(--s-start-0), transparent var(--s-end-0)),
+    radial-gradient(circle at var(--x-1) var(--y-1), var(--c-1) var(--s-start-1), transparent var(--s-end-1)),
+    radial-gradient(circle at var(--x-2) var(--y-2), var(--c-2) var(--s-start-2), transparent var(--s-end-2));
+  animation: hero-gradient-animation 10s linear infinite alternate;
+  background-blend-mode: normal, normal, normal;
+}
+
+
