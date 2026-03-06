@@ -1,0 +1,82 @@
+[
+  {
+    "id": "swu-004",
+    "slug": "atelier-cereza",
+    "name": "Atelier Cereza",
+    "description": "Moda femenina consciente con textiles locales y cortes limpios.",
+    "category": "Moda",
+    "zone": "El Poblado",
+    "instagramUrl": "https://instagram.com/ateliercereza",
+    "whatsappUrl": "https://wa.me/573000000004"
+  },
+  {
+    "id": "swu-006",
+    "slug": "ritual-home",
+    "name": "Ritual Home",
+    "description": "Decoracion sensorial y piezas para hogares con calma.",
+    "category": "Decoracion",
+    "zone": "Sabaneta",
+    "instagramUrl": "https://instagram.com/ritualhome",
+    "whatsappUrl": "https://wa.me/573000000006"
+  },
+  {
+    "id": "swu-009",
+    "slug": "clara-skin-lab",
+    "name": "Clara Skin Lab",
+    "description": "Cuidado personal con protocolos faciales avanzados.",
+    "category": "Cuidado personal",
+    "zone": "Envigado",
+    "instagramUrl": "https://instagram.com/claraskinlab",
+    "whatsappUrl": "https://wa.me/573000000009"
+  },
+  {
+    "id": "swu-012",
+    "slug": "senda-gastronomica",
+    "name": "Senda Gastronomica",
+    "description": "Catering de autor con menu saludable y local.",
+    "category": "Gastronomia",
+    "zone": "Laureles",
+    "instagramUrl": "https://instagram.com/sendagastro",
+    "whatsappUrl": "https://wa.me/573000000012"
+  },
+  {
+    "id": "swu-014",
+    "slug": "lumen-edu",
+    "name": "Lumen Edu",
+    "description": "Formacion en liderazgo femenino con mentorias practicas.",
+    "category": "Educacion",
+    "zone": "Online",
+    "instagramUrl": "https://instagram.com/lumenedu",
+    "whatsappUrl": "https://wa.me/573000000014"
+  },
+  {
+    "id": "swu-015",
+    "slug": "ruta-serena",
+    "name": "Ruta Serena",
+    "description": "Turismo de bienestar con rutas personalizadas.",
+    "category": "Turismo",
+    "zone": "Centro",
+    "instagramUrl": "https://instagram.com/rutaserena",
+    "whatsappUrl": "https://wa.me/573000000015"
+  },
+  {
+    "id": "swu-017",
+    "slug": "aura-pets",
+    "name": "Aura Pets",
+    "description": "Boutique para mascotas con regalos personalizados.",
+    "category": "Mascotas",
+    "zone": "Envigado",
+    "instagramUrl": "https://instagram.com/aurapets",
+    "whatsappUrl": "https://wa.me/573000000017"
+  },
+  {
+    "id": "swu-018",
+    "slug": "casa-lienzo",
+    "name": "Casa Lienzo",
+    "description": "Decoracion y arte mural para espacios corporativos.",
+    "category": "Decoracion",
+    "zone": "Laureles",
+    "instagramUrl": "https://instagram.com/casalienzo",
+    "whatsappUrl": "https://wa.me/573000000018"
+  }
+]

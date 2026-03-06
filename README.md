@@ -177,3 +177,34 @@ La opción más simple es **Vercel** (nativo para Next.js):
 ---
 
 Si quieres, puedo dejar también un `README-DEPLOY.md` separado con guía paso a paso para Vercel + dominio personalizado + variables por ambiente.
+
+## 13. MVP del MVP (entrega academica)
+
+Flujo implementado:
+
+1. Ir a `http://localhost:3000/directorio-mvp`
+2. Buscar por texto y/o categoria
+3. Ver resultados desde `GET /api/directory`
+4. Entrar al detalle por `slug`
+5. Hacer click en `Me interesa`
+6. Guardar evento con `POST /api/events`
+7. Ver confirmacion visible: `Evento guardado`
+
+PoC (Hello World API):
+
+- `GET http://localhost:3000/api/hello`
+
+Persistencia local MVP:
+
+- Dataset: `data/directory.json`
+- Eventos: `data/events.json`
+
+## 14. Nota de simplificacion
+
+La version anterior fue retirada para la entrega academica.
+
+Ruta unica oficial del MVP:
+
+- `http://localhost:3000/directorio`
+
+La ruta `directorio-mvp` ya no se usa.
